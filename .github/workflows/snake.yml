@@ -24,7 +24,7 @@ jobs:
       - name: Pick today's game
         id: pick
         run: |
-          GAMES=(pacman breakout galaga puzzle-bobble bomberman minesweeper)
+          GAMES=(pacman breakout galaga puzzle-bobble bomberman minesweeper snake tetris)
           RANDOM_INDEX=$(( RANDOM % ${#GAMES[@]} ))
           GAME=${GAMES[$RANDOM_INDEX]}
           echo "game=$GAME" >> "$GITHUB_OUTPUT"
